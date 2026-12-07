@@ -1,0 +1,151 @@
+{
+  "slug": "demo-plombier",
+  "demo": true,
+  "name": "Bénezet Plomberie",
+  "logo": { "word": "Bénezet", "sub": "Plomberie · Chauffage", "icon": "drop" },
+  "schemaType": "Plumber",
+  "priceRange": "€€",
+  "phone": "04 65 71 20 84",
+  "city": "Avignon",
+  "postalCode": "84000",
+  "colors": {
+    "brand": "#1747b8", "brandDeep": "#0e2d78", "brandInk": "#1747b8",
+    "accent": "#ffcf33", "accentInk": "#16181d",
+    "sand": "#f6eedd", "line": "#e7dcc4",
+    "skyMid": "#7fb2ec", "skyLow": "#fde6bd",
+    "tipBg": "rgba(255,255,255,.5)"
+  },
+  "scene": {
+    "subject": "van",
+    "alt": "Illustration : l’utilitaire de Bénezet Plomberie devant le Palais des Papes, le pont d’Avignon et le mont Ventoux"
+  },
+  "seo": {
+    "title": "Plombier à Avignon : dépannage 7j/7, devis gratuit | Bénezet Plomberie",
+    "description": "Fuite d’eau, WC bouché, chauffe-eau en panne ? Bénezet Plomberie intervient en 1 h environ à Avignon et 20 km autour. Prix annoncé avant travaux. Tél. 04 65 71 20 84."
+  },
+  "hero": {
+    "title": "Plombier à Avignon, dépannage rapide 7j/7",
+    "text": "Fuite d’eau, WC bouché, plus d’eau chaude ? Un plombier arrive chez vous en 1 h environ, à Avignon et dans un rayon de 20 km. Le prix est annoncé avant de commencer.",
+    "cta": "Demander un devis gratuit",
+    "cta2": "Voir les tarifs",
+    "cta2Href": "#tarifs"
+  },
+  "promises": ["Devis gratuit", "Prix annoncé avant travaux", "Sur place en 1 h environ", "Chantier laissé propre"],
+  "card": { "label": "Urgence plomberie", "note": "Urgences 7j/7 de 7 h à 22 h" },
+  "hours": {
+    "rows": [
+      { "d": "Lundi – vendredi", "h": "7 h 30 – 19 h" },
+      { "d": "Samedi", "h": "8 h – 12 h" },
+      { "d": "Urgences 7j/7", "h": "7 h – 22 h" }
+    ],
+    "spec": [{ "days": [1, 2, 3, 4, 5, 6, 7], "opens": "07:00", "closes": "22:00" }],
+    "openText": "On décroche maintenant",
+    "closedText": "Fermé : rappel"
+  },
+  "services": {
+    "title": "Plombier chauffagiste à Avignon : nos services",
+    "intro": "Dépannage urgent ou travaux prévus : le plombier arrive avec le matériel nécessaire pour réparer dès le premier passage dans la plupart des cas.",
+    "items": [
+      { "icon": "drop", "title": "Recherche et réparation de fuite", "text": "Fuite visible ou cachée, compteur qui tourne : on localise sans casser (caméra thermique, gaz traceur) et on répare dans la foulée." },
+      { "icon": "plunger", "title": "Débouchage WC et canalisations", "text": "Évier, douche, WC ou colonne bouchés : débouchage au furet ou par hydrocurage, avec inspection caméra si besoin." },
+      { "icon": "boiler", "title": "Chauffe-eau et ballon thermodynamique", "text": "Dépannage, détartrage et remplacement de chauffe-eau électrique, gaz ou thermodynamique, toutes marques." },
+      { "icon": "shower", "title": "Salle de bain clé en main", "text": "Douche à l’italienne, baignoire remplacée par une douche, meuble vasque : un seul interlocuteur du devis à la finition." },
+      { "icon": "softener", "title": "Adoucisseur et traitement de l’eau", "text": "L’eau du Vaucluse est calcaire. Un adoucisseur protège le chauffe-eau, la robinetterie et l’électroménager." },
+      { "icon": "snow", "title": "Climatisation et pompe à chaleur", "text": "Pose et entretien de clim réversible et de pompe à chaleur air-eau, pour les étés provençaux comme pour l’hiver." }
+    ]
+  },
+  "band": {
+    "title": "Fuite d’eau : les bons réflexes en attendant le plombier",
+    "text": "Trois gestes simples limitent les dégâts. Ensuite, appelez : on vous guide au téléphone.",
+    "cta": "Appeler le 04 65 71 20 84",
+    "icon": "phone",
+    "items": [
+      { "icon": "valve", "title": "Coupez l’arrivée d’eau", "text": "Le robinet général se trouve près du compteur, souvent dans un regard extérieur ou sous l’évier." },
+      { "icon": "plug", "title": "Protégez l’installation électrique", "text": "Si l’eau approche des prises ou du tableau, abaissez le disjoncteur général avant d’éponger." },
+      { "icon": "camera", "title": "Prenez des photos", "text": "Utiles pour l’assurance. Joignez-les au formulaire : on prépare l’intervention avant d’arriver." }
+    ]
+  },
+  "pricing": {
+    "title": "Des prix clairs, annoncés avant de commencer",
+    "text": "Le tarif des dépannages courants est donné au téléphone. Pour les travaux, vous recevez un devis écrit et détaillé, gratuit et sans engagement.",
+    "vat": "TVA à 10 % pour les travaux dans un logement de plus de 2 ans.",
+    "cta": "Demander un devis gratuit",
+    "cardTitle": "Tarifs de dépannage TTC",
+    "rows": [
+      { "label": "Déplacement et diagnostic à Avignon", "price": "49 €", "note": "offert si vous acceptez le devis" },
+      { "label": "Débouchage WC, évier ou douche", "price": "dès 90 €" },
+      { "label": "Remplacement d’un mitigeur", "price": "dès 95 €", "note": "pose seule, hors fourniture" },
+      { "label": "Recherche de fuite sans casse", "price": "dès 250 €" },
+      { "label": "Chauffe-eau électrique 200 L posé", "price": "dès 990 €" },
+      { "label": "Soirs, week-ends et jours fériés", "price": "+ 50 %" }
+    ],
+    "sample": "Tarifs d’exemple pour la maquette."
+  },
+  "steps": {
+    "title": "Comment ça se passe ?",
+    "text": "Un seul interlocuteur, du premier appel à la facture.",
+    "items": [
+      { "icon": "phone", "title": "Vous appelez ou envoyez une photo", "text": "On vous répond directement, sans plateforme. Une photo du problème permet souvent de chiffrer à distance." },
+      { "icon": "clipboard", "title": "Diagnostic et prix annoncé", "text": "Sur place, le plombier explique la panne et annonce le prix. Rien n’est fait sans votre accord." },
+      { "icon": "shield", "title": "Réparation et facture détaillée", "text": "Intervention soignée, chantier nettoyé, facture détaillée à joindre à votre dossier d’assurance si besoin." }
+    ]
+  },
+  "zone": {
+    "title": "Zone d’intervention : Avignon et 20 km autour",
+    "text": "Basés à Avignon, nous intervenons en 1 h environ dans tout le Grand Avignon, et jusqu’à Sorgues, Châteaurenard ou L’Isle-sur-la-Sorgue.",
+    "mapAlt": "Carte : Avignon au centre, les communes desservies et les cercles de 10 et 20 km, avec le Rhône et la Durance",
+    "center": { "lat": 43.9493, "lon": 4.8055 },
+    "rings": [10, 20],
+    "communes": ["Avignon", "Le Pontet", "Villeneuve-lès-Avignon", "Les Angles", "Montfavet", "Morières-lès-Avignon", "Vedène", "Sorgues", "Saint-Saturnin-lès-Avignon", "Entraigues-sur-la-Sorgue", "Caumont-sur-Durance", "Le Thor", "L'Isle-sur-la-Sorgue", "Châteaurenard", "Rognonas", "Barbentane", "Noves", "Pujaut", "Rochefort-du-Gard", "Bédarrides"]
+  },
+  "reviews": [],
+  "reviewsTitle": "Avis clients",
+  "reviewsIntro": "Ce que disent nos clients sur Google.",
+  "demoNotes": {
+    "reviews": "Ici s’affichent les vrais avis Google de l’artisan, avec sa note moyenne, repris de sa fiche Google. Rien n’est inventé : sans avis, la section n’apparaît pas."
+  },
+  "faq": {
+    "title": "Questions fréquentes",
+    "text": "Une autre question ? Appelez-nous, on vous répond directement au",
+    "items": [
+      { "q": "Combien coûte l’intervention d’un plombier à Avignon ?", "a": "Le déplacement avec diagnostic est facturé 49 € TTC dans Avignon, et offert si vous acceptez le devis. Pour un débouchage simple, comptez à partir de 90 €. Le prix est toujours annoncé avant de commencer." },
+      { "q": "Intervenez-vous le week-end et les jours fériés ?", "a": "Oui pour les urgences (fuite, plus d’eau chaude, WC bouché), 7j/7 de 7 h à 22 h. La majoration éventuelle est annoncée au téléphone, avant le déplacement." },
+      { "q": "Mon chauffe-eau ne chauffe plus : que vérifier avant d’appeler ?", "a": "Regardez le disjoncteur du chauffe-eau au tableau électrique et la position du contacteur heures creuses (Auto ou Marche forcée). Si le groupe de sécurité coule en continu ou si le disjoncteur saute, coupez l’alimentation et appelez-nous." },
+      { "q": "L’eau est calcaire dans le Vaucluse : faut-il un adoucisseur ?", "a": "Le calcaire entartre le chauffe-eau, la robinetterie et l’électroménager. Un adoucisseur réglé autour de 10 à 15 °f les protège sans rendre l’eau agressive. Nous mesurons la dureté de votre eau lors de notre passage." },
+      { "q": "Faites-vous un rapport pour l’assurance en cas de dégât des eaux ?", "a": "Oui. Après la recherche de fuite, vous recevez un rapport avec photos et une facture détaillée, à joindre à votre déclaration et au constat amiable dégât des eaux." },
+      { "q": "Quelle TVA s’applique à mes travaux ?", "a": "Dans un logement de plus de 2 ans, la plupart des travaux de plomberie sont à 10 %, et certains travaux d’économie d’énergie à 5,5 %. Le taux applicable figure sur le devis." }
+    ]
+  },
+  "contact": {
+    "title": "Demandez votre devis gratuit",
+    "text": "Réponse sous 2 h en journée. Pour une fuite ou une panne d’eau chaude, appelez directement : c’est plus rapide.",
+    "formTitle": "Décrivez votre besoin",
+    "fields": ["name", "phone", "commune", "need", "message", "photo"],
+    "needs": ["Fuite d’eau", "Débouchage", "Chauffe-eau", "Salle de bain", "Adoucisseur", "Climatisation ou pompe à chaleur", "Autre"],
+    "submit": "Envoyer ma demande",
+    "short": "Devis gratuit"
+  },
+  "form": {
+    "endpoint": "",
+    "hidden": {},
+    "texts": {
+      "demo": "Maquette : rien n’a été envoyé. Sur le site en ligne, la demande arrive directement par e-mail chez l’artisan, photo jointe.",
+      "sending": "Envoi en cours…",
+      "success": "Merci ! Votre demande est bien partie : nous vous rappelons sous 2 h en journée.",
+      "error": "L’envoi n’a pas abouti. Appelez-nous au 04 65 71 20 84."
+    }
+  },
+  "footer": { "about": "Plombier chauffagiste à Avignon : dépannage, chauffe-eau, salle de bain et traitement de l’eau dans tout le Grand Avignon." },
+  "legal": {
+    "company": "Bénezet Plomberie (entreprise fictive)",
+    "form": "Entreprise individuelle",
+    "siret": "000 000 000 00000",
+    "registry": "Registre national des entreprises (RNE)",
+    "vat": "FR00 000000000",
+    "email": "contact@benezet-plomberie.example",
+    "director": "Le dirigeant de l’entreprise",
+    "insurance": "Assurance responsabilité civile décennale : nom de l’assureur, numéro de contrat et zone couverte, à reprendre de l’attestation de l’artisan (ces mentions sont aussi obligatoires sur ses devis et factures).",
+    "mediator": "nom et site du médiateur choisi par l’entreprise, à indiquer avant la mise en ligne.",
+    "host": { "name": "Cloudflare, Inc.", "address": "101 Townsend Street, San Francisco, CA 94107, États-Unis", "url": "https://www.cloudflare.com" }
+  }
+}

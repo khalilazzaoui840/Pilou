@@ -1,0 +1,170 @@
+{
+  "slug": "demo-garage",
+  "demo": true,
+  "name": "Garage de l’Oulle",
+  "logo": { "word": "Garage de l’Oulle", "sub": "Mécanique toutes marques", "icon": "wrench" },
+  "schemaType": "AutoRepair",
+  "priceRange": "€€",
+  "phone": "04 65 71 33 84",
+  "city": "Avignon",
+  "postalCode": "84000",
+  "colors": {
+    "brand": "#1f2328", "brandDeep": "#131518", "brandInk": "#c62a1f",
+    "accent": "#d42a20", "accentInk": "#ffffff", "car": "#d42a20",
+    "sand": "#f4efe6", "line": "#e4dccd",
+    "skyMid": "#a3624f", "skyLow": "#ffbf7a",
+    "board": "#1f2328", "boardPrice": "#ffcc4d",
+    "tipBg": "rgba(0,0,0,.16)"
+  },
+  "scene": {
+    "subject": "garage",
+    "sign": "Garage de l’Oulle",
+    "alt": "Illustration : la façade du Garage de l’Oulle au coucher du soleil, devant le Palais des Papes et le pont d’Avignon",
+    "palette": {
+      "far": "#8f707a", "cap": "#d9c4c2", "sun": "#ffd28c", "sunX": 1250, "sunY": 352,
+      "water": "#c48e7c", "waterDeep": "#9c6c60", "bank": "#c9a67e",
+      "stone": "#e2b788", "stoneShade": "#bb8c5c", "stoneLight": "#f1cfa0", "stoneDark": "#6e4b2c", "gold": "#ffcf5a",
+      "wall": "#d8a974", "wallShade": "#b07f50", "ground": "#dcc5a3", "groundLine": "#cbb08a",
+      "tree": "#2a4a35", "treeShade": "#1f3a28", "foliage": "#5d7e4b", "foliageShade": "#4a663b", "shadow": "#3b2a1a",
+      "facade": "#efe1c9", "facadeShade": "#cdb898", "glowTop": "#ffe2a3", "glowBottom": "#f6ad55", "board": "#3a3f47"
+    }
+  },
+  "seo": {
+    "title": "Garage automobile à Avignon : entretien, freins, clim | Garage de l’Oulle",
+    "description": "Révision, freinage, pneus, climatisation et diagnostic toutes marques à Avignon. Devis avant travaux, garantie constructeur préservée, rendez-vous en ligne."
+  },
+  "hero": {
+    "title": "Votre garage à Avignon, toutes marques",
+    "text": "Révision, freins, pneus, clim, diagnostic : un devis clair avant chaque intervention, une voiture rendue à l’heure dite, et votre garantie constructeur préservée.",
+    "cta": "Prendre rendez-vous",
+    "cta2": "Voir les forfaits",
+    "cta2Href": "#tarifs"
+  },
+  "promises": ["Devis avant travaux", "Garantie constructeur préservée", "Véhicule de prêt sur réservation", "Pièces de qualité d’origine"],
+  "card": { "label": "Atelier sur rendez-vous", "note": "Du lundi au samedi matin" },
+  "hours": {
+    "rows": [
+      { "d": "Lundi – vendredi", "h": "8 h – 12 h · 14 h – 18 h 30" },
+      { "d": "Samedi", "h": "8 h 30 – 12 h" },
+      { "d": "Dimanche", "h": "Fermé" }
+    ],
+    "spec": [
+      { "days": [1, 2, 3, 4, 5], "opens": "08:00", "closes": "12:00" },
+      { "days": [1, 2, 3, 4, 5], "opens": "14:00", "closes": "18:30" },
+      { "days": [6], "opens": "08:30", "closes": "12:00" }
+    ],
+    "openText": "Atelier ouvert",
+    "closedText": "Fermé : réouverture"
+  },
+  "services": {
+    "title": "Entretien et réparation toutes marques",
+    "intro": "Citadine, SUV, utilitaire ou hybride : nous suivons le programme d’entretien de votre constructeur et expliquons chaque intervention avant de la faire.",
+    "more": "Toutes marques : Renault, Peugeot, Citroën, Dacia, Volkswagen, Toyota, Fiat, Ford, Opel, Hyundai, Kia, Nissan, Škoda, Seat…",
+    "items": [
+      { "icon": "oil", "title": "Révision et vidange", "text": "Entretien selon le carnet constructeur, carnet tamponné et rappel par SMS avant la prochaine révision." },
+      { "icon": "brake", "title": "Freinage", "text": "Plaquettes, disques, liquide de frein : usure contrôlée à chaque passage, remplacement seulement si nécessaire." },
+      { "icon": "tyre", "title": "Pneus et géométrie", "text": "Montage, équilibrage, parallélisme ; pneus été, hiver ou 4 saisons au juste prix, toutes dimensions." },
+      { "icon": "snow", "title": "Climatisation", "text": "Recharge, recherche de fuite et désinfection du circuit, au gaz R134a ou R1234yf selon votre véhicule." },
+      { "icon": "gauge", "title": "Diagnostic électronique", "text": "Un voyant allumé ? Lecture des codes défaut toutes marques et explication claire de la panne avant réparation." },
+      { "icon": "belt", "title": "Distribution, embrayage, batterie", "text": "Les grosses interventions, avec un devis détaillé et un délai annoncé avant de commencer." }
+    ]
+  },
+  "band": {
+    "title": "Contrôle technique : on prépare le passage",
+    "text": "Évitez la contre-visite : faites vérifier votre voiture quelques jours avant le contrôle.",
+    "cta": "Réserver un pré-contrôle",
+    "href": "#contact",
+    "icon": "calendar",
+    "items": [
+      { "icon": "clipboard", "title": "Pré-contrôle complet", "text": "Éclairage, freinage, pneus, échappement, pollution : les points qui font le plus souvent échouer le contrôle." },
+      { "icon": "wrench", "title": "Réparations ciblées", "text": "Seulement ce qui est nécessaire, avec un devis validé avant toute intervention." },
+      { "icon": "check", "title": "Contre-visite sereine", "text": "Défaillance relevée au contrôle ? Réparation rapide pour repasser dans le délai de 2 mois." }
+    ]
+  },
+  "pricing": {
+    "nav": "Forfaits",
+    "style": "board",
+    "title": "Des forfaits clairs, pièces et main-d’œuvre comprises",
+    "text": "Prix pour une citadine courante. Le prix exact de votre véhicule est confirmé avant l’intervention, à partir de votre immatriculation.",
+    "cta": "Demander un devis",
+    "cardTitle": "Forfaits atelier TTC",
+    "rows": [
+      { "label": "Vidange + filtre à huile", "price": "dès 89 €" },
+      { "label": "Révision constructeur complète", "price": "dès 169 €" },
+      { "label": "Recharge climatisation", "price": "dès 69 €" },
+      { "label": "Plaquettes de frein avant", "price": "dès 119 €" },
+      { "label": "Diagnostic électronique", "price": "39 €", "note": "déduit si vous faites la réparation" },
+      { "label": "Pré-contrôle technique", "price": "29 €" }
+    ],
+    "sample": "Tarifs d’exemple pour la maquette."
+  },
+  "steps": {
+    "title": "Comment ça se passe ?",
+    "text": "Un rendez-vous simple, un prix connu d’avance, une voiture rendue à l’heure dite.",
+    "items": [
+      { "icon": "calendar", "title": "Vous réservez un créneau", "text": "En ligne ou par téléphone, avec votre immatriculation : les pièces sont prêtes à votre arrivée." },
+      { "icon": "clipboard", "title": "Devis validé avant travaux", "text": "Si l’on découvre autre chose, on vous appelle. Rien n’est fait sans votre accord." },
+      { "icon": "key", "title": "Vous récupérez votre voiture", "text": "Facture détaillée, pièces remplacées montrées sur demande, carnet d’entretien tamponné." }
+    ]
+  },
+  "zone": {
+    "nav": "Accès",
+    "title": "Un garage facile d’accès, au cœur du Grand Avignon",
+    "text": "À un quart d’heure de Villeneuve, du Pontet, de Sorgues ou de Châteaurenard. Une boîte à clés permet de déposer votre voiture avant l’ouverture.",
+    "mapAlt": "Carte : le garage à Avignon et les communes à moins de 15 km, avec le Rhône et la Durance",
+    "center": { "lat": 43.9493, "lon": 4.8055 },
+    "rings": [5, 10, 15],
+    "communes": ["Avignon", "Le Pontet", "Villeneuve-lès-Avignon", "Les Angles", "Montfavet", "Morières-lès-Avignon", "Vedène", "Sorgues", "Saint-Saturnin-lès-Avignon", "Entraigues-sur-la-Sorgue", "Caumont-sur-Durance", "Châteaurenard", "Rognonas", "Barbentane", "Rochefort-du-Gard", "Pujaut"]
+  },
+  "reviews": [],
+  "reviewsTitle": "Avis clients",
+  "reviewsIntro": "Ce que disent nos clients sur Google.",
+  "demoNotes": {
+    "reviews": "Ici s’affichent les vrais avis Google du garage, avec sa note moyenne, repris de sa fiche Google. Rien n’est inventé : sans avis, la section n’apparaît pas."
+  },
+  "faq": {
+    "title": "Questions fréquentes",
+    "text": "Une autre question ? Appelez l’atelier au",
+    "items": [
+      { "q": "Faire l’entretien chez vous, est-ce que je garde la garantie constructeur ?", "a": "Oui. La réglementation européenne (règlement 461/2010) vous laisse libre de faire entretenir votre voiture sous garantie dans le garage de votre choix, si le programme du constructeur est suivi avec des pièces de qualité équivalente. Nous tamponnons votre carnet." },
+      { "q": "Combien de temps dure une révision ?", "a": "Comptez une demi-journée pour une révision avec vidange : déposez votre voiture le matin, récupérez-la le soir. Pour une vidange simple, vous pouvez attendre sur place." },
+      { "q": "Ma clim ne fait plus de froid, que faire ?", "a": "Le circuit perd un peu de gaz chaque année. Une recharge tous les 2 à 3 ans, avec contrôle d’étanchéité, suffit le plus souvent. Si la clim sent mauvais, une désinfection du circuit s’impose." },
+      { "q": "Proposez-vous un véhicule de remplacement ?", "a": "Oui, un véhicule de prêt est disponible sur réservation pour les interventions de plus d’une journée. Demandez-le en prenant rendez-vous." },
+      { "q": "Puis-je apporter mes propres pièces ?", "a": "C’est possible pour certaines interventions, mais la garantie ne porte alors que sur la main-d’œuvre. Nous conseillons des pièces de qualité d’origine, garanties pièces et main-d’œuvre." },
+      { "q": "Entretenez-vous les voitures hybrides ?", "a": "Oui pour l’entretien courant de la plupart des hybrides : vidange, freins, pneus, clim. Si une intervention touche la partie haute tension, nous vous le disons avant de l’accepter." }
+    ]
+  },
+  "contact": {
+    "title": "Prendre rendez-vous",
+    "text": "Indiquez votre immatriculation : on identifie votre véhicule et on vous rappelle pour confirmer le créneau et le prix.",
+    "formTitle": "Votre rendez-vous",
+    "fields": ["name", "phone", "plate", "vehicle", "need", "date", "message"],
+    "needLabel": "Prestation",
+    "needs": ["Révision ou vidange", "Freinage", "Pneus", "Climatisation", "Voyant allumé, diagnostic", "Pré-contrôle technique", "Autre"],
+    "messageLabel": "Précisions (bruit, voyant, kilométrage…)",
+    "submit": "Demander ce rendez-vous",
+    "short": "Rendez-vous"
+  },
+  "form": {
+    "endpoint": "",
+    "hidden": {},
+    "texts": {
+      "demo": "Maquette : rien n’a été envoyé. Sur le site en ligne, la demande arrive par e-mail au garage, qui vous rappelle pour confirmer le créneau.",
+      "sending": "Envoi en cours…",
+      "success": "Merci ! Nous vous rappelons dans la journée pour confirmer votre rendez-vous.",
+      "error": "L’envoi n’a pas abouti. Appelez l’atelier au 04 65 71 33 84."
+    }
+  },
+  "footer": { "about": "Garage indépendant à Avignon : entretien, freinage, pneus, climatisation et diagnostic toutes marques." },
+  "legal": {
+    "company": "Garage de l’Oulle (entreprise fictive)",
+    "form": "SARL",
+    "siret": "000 000 000 00000",
+    "registry": "Registre national des entreprises (RNE)",
+    "vat": "FR00 000000000",
+    "email": "atelier@garage-oulle.example",
+    "director": "Le gérant de la société",
+    "mediator": "nom et site du médiateur choisi par le garage, à indiquer avant la mise en ligne.",
+    "host": { "name": "Cloudflare, Inc.", "address": "101 Townsend Street, San Francisco, CA 94107, États-Unis", "url": "https://www.cloudflare.com" }
+  }
+}
